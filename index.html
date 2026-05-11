@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500&display=swap" rel="stylesheet">
+    <link>
+    
+    <style>
+
+        html {
+    scroll-behavior: smooth;
+}
+
+.font {
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+
+.kfont{font-family: 'SchoolSafetyGoodSupport';}
+@font-face {
+    font-family: 'SchoolSafetyGoodSupport';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/HakgyoansimBareondotumR.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SchoolSafetyGoodSupport';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/HakgyoansimBareondotumB.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+body,h1,h2,p {font-family:'SchoolSafetyGoodSupport'; }
+
+        body,h1,h2,p,ul,li{margin:0;padding:0; line-height: 150%;}
+
+        section{padding: 20px; 0px;}
+
+        header{padding: 0px; 0px;}
+
+        section{overflow: hidden;}
+
+        body{padding-top: 50px;}
+
+        header{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        }
+    
+        .contents
+            {width: 100%;
+            max-width: 1400px;
+            background-color: rgb(234, 234, 234);
+            margin: auto;
+            padding: 70px; 
+            position: relative;
+            box-sizing: border-box;}
+
+
+
+            .ncontents
+            {width: 100%;
+            max-width: 1200px;
+            
+            margin: auto;
+            padding: 70px; 
+            position: relative;
+            box-sizing: border-box;}
+
+        .mcontents
+            {width: 1500px;
+            background-color: rgb(234, 234, 234);
+            margin: auto;
+            padding: 50px;
+            position: relative;}
+
+        .bcontents
+            {width: 1200px;
+                max-width: 1200px;
+            margin: auto;
+
+            padding: 70px;
+            position: relative;}
+
+
+        
+        img{display: block;}
+        
+
+
+        .flex{display: flex;
+                justify-content: space-between; width:100%;}
+
+        .imgflex{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 200px;
+            }
+
+            .column {
+            flex: 1;                
+            display: flex;
+            flex-direction: column;  
+            }
+
+
+
+        .logo{
+
+                padding: 20px 20px;
+                font-size: 30px;
+                font-family: "Chakra Petch", sans-serif;
+                font-weight: 700;
+                font-style: normal;}
+        .menu{
+                display: flex;
+                font-size: 30px;
+            }
+        li{list-style-type: none;
+        font-family: "Chakra Petch", sans-serif;
+        font-weight: 700;
+        font-style: normal;}
+        a{display:block; 
+            
+            padding:10px;
+            color: rgb(17, 0, 255);}
+        a:hover{background: rgb(255, 255, 255);
+                color: rgb(0, 0, 0);}
+        .maintitle{text-align: center; font-size: 4em;}
+
+
+        .pic{background: url(1st.png);
+            background-size:100%;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            background-attachment: fixed;
+            align-content: center;
+	        padding: 600px 0px;}
+
+        .pic2{background: url(nureal.png);
+            background-size:100%;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-content: center;
+	    padding: 400px 0px;}
+        
+        .center{text-align: center;}
+        .left{text-align: left;}
+        .right{text-align: right;}
+
+        .video{width: 1000px;}
+
+
+
+    .moving-box {
+    /* Key animation properties */
+    justify-content: center;
+    margin: auto;
+    width: 4000px;
+    animation-name: slide;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate; 
+    animation-timing-function: ease-in-out;}
+
+    @keyframes slide {
+    from { transform: translateX(-1400px); }
+    to { transform: translateX(-200px); }
+    
+    }
+
+
+    .img-box img {
+  transition: transform 0.3s ease;
+}
+
+.img-box:hover img {
+  transform: scale(1.1);
+}
+
+
+    .repel-title {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    font-size: 10rem;
+    line-height: 150px;
+    color: blue;
+    user-select: none;}
+    .repel-char {
+    display: inline-block;
+    transition: transform 0.15s ease-out;
+    cursor: default;}
+
+
+    .footer{line-height: 50px;}
+    .box
+        {width: 200px; height: 40px;
+        background-color: rgb(210, 210, 210);
+        padding: 10px 20px;
+        border: 2px solid black;
+        border-radius: 15px;
+        display: block;}
+
+    .rotate-target {
+    transition: transform 0.5s ease-in-out; 
+    }
+
+    .rotate-target:hover {
+    transform: rotateY(360deg);
+    }
+
+.img{display: block;}
+    .absolute{position: absolute; left: 0; top: 0; z-index: 9999;}
+
+  .pricing-flex {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+  }
+
+  .box {
+    width: 400px;
+    height: 400px;
+    padding: 40px 30px;
+    border: 1px solid white;
+    border-radius: 15px;
+    background-color: #0a0a0a;
+    display: flex;
+    flex-direction: column;   
+    align-items: center;     
+    text-align: center;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 14px 0;
+    margin-top: 16px;
+    background: #0000ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+
+.gallery {
+        display: flex;
+        gap: 16px;
+        width: 100%;
+        max-width: 1250px;
+        align-items: center;
+        margin: auto;
+    }
+ 
+    .card {
+        flex: 1;
+        min-width: 0;
+        position: relative;
+        overflow: hidden;
+        height: 320px;
+        cursor: pointer;
+    }
+ 
+    .card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.5s ease;
+    }
+ 
+    .card:hover img {
+      transform: scale(1.07);
+    }
+ 
+    /* 오버레이 */
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.5rem;
+      transition: background 0.4s ease;
+    }
+ 
+    .card:hover .overlay {
+      background: rgba(0, 0, 0, 0.6);
+    }
+ 
+    /* 텍스트 공통 */
+    .overlay-title,
+    .overlay-sub {
+      color: #fff;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(14px);
+    }
+ 
+    .overlay-title {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      margin-bottom: 6px;
+      transition: opacity 0.35s ease 0.05s, transform 0.35s ease 0.05s;
+    }
+ 
+
+ 
+    .card:hover .overlay-title,
+    .card:hover .overlay-sub {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+
+
+</style>
+
+
+</head>
+
+<!--헤더 시작 -->
+
+<body style="background-color: rgb(234, 234, 234);">
+    <header>
+        <nav>
+            <div class="flex">
+            <div class="logo" style="color: blue;">CUSTOM AG</div>
+                <ul class="menu">
+                    <li class="item">
+                        <a href="#about">About</a>
+                    </li>
+
+                    <li class="item">
+                        <a href="#plans">Plans</a>
+                    </li>
+
+                    <li class="item">
+                        <a href="">Login</a>
+                    </li>
+
+                    <li class="item">
+                        <a href="">CUSTOM</a>
+                    </li>
+
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+    <!--메인화면-->
+
+
+
+
+
+    <section style="background-color: rgb(234, 234, 234);">
+        <div class="mcontents repel-title font" id="title"></div>
+            
+            <script>
+            const text = ["CUSTOM", "ALGORITHM"];
+            const titleEl = document.getElementById("title");
+
+            text.forEach(line => {
+                const lineDiv = document.createElement("div");
+                lineDiv.style.display = "flex";
+                
+                line.split("").forEach(ch => {
+                    const span = document.createElement("span");
+                    span.className = "repel-char";
+                    span.textContent = ch;
+                    lineDiv.appendChild(span);
+                });
+                
+                titleEl.appendChild(lineDiv);
+                });
+            const chars = document.querySelectorAll(".repel-char");
+            const RADIUS = 100;   
+            const STRENGTH = 80;  
+
+            document.addEventListener("mousemove", e => {
+                chars.forEach(char => {
+                const rect = char.getBoundingClientRect();
+                const cx = rect.left + rect.width / 2;
+                const cy = rect.top + rect.height / 2;
+                const dx = e.clientX - cx;
+                const dy = e.clientY - cy;
+                const dist = Math.sqrt(dx * dx + dy * dy);
+
+                if (dist < RADIUS) {
+                const force = (1 - dist / RADIUS) * STRENGTH;
+                // tx 제거, ty는 항상 위쪽(음수)으로 고정
+                char.style.transform = `translateY(${-force}px)`;
+                } else {
+                char.style.transform = "translate(0, 0)";
+                }
+
+                });
+            });
+            </script>
+
+            <img class="moving-box" src="Group 27.png" style="margin-bottom: 100px;">
+            </div>
+    </section>
+
+
+
+<!--내용 시작-->
+
+
+    <section id="about" class="pic" style="color: white;">
+        <div class="bcontents center">
+            <h2 style="font-size: 2rem;">알고리즘에 매일같이 뜨는 똑같은 컨텐츠들</h2>
+        </div>
+    </section>
+
+
+    <section class="pic2" style="color: white;">
+        <div class="bcontents left">
+            <h2 style="font-size:4rem; margin-bottom: 0px;">지긋지긋한 똑같은 알고리즘</h2>
+            <p style="font-size: 2rem;">
+                매일 보는 똑같은 컨텐츠가 지겹지 않으신가요? </p>
+        </div>
+    </section>
+
+
+    <section style="padding-bottom: 100px;">
+        <div class="contents left" >
+            <h2 style="font-size: 3rem; margin-top: 300px; line-height: 130%;">
+                알고리즘은 사용자의 행동을 
+                <br>기반으로 생성됩니다.</h2>
+        </div>
+        
+    <div class="gallery">
+        <div class="card">
+        <img src="bc1.png">
+        <div class="overlay">
+            <p class="overlay-title">시청 시간</p>
+        </div>
+    </div>
+
+        <div class="card">
+        <img src="bc2.png">
+        <div class="overlay">
+            <p class="overlay-title">클릭</p>
+        </div>
+        </div>
+
+        <div class="card">
+        <img src="bc3.png">
+        <div class="overlay">
+            <p class="overlay-title">좋아요</p>
+        </div>
+        </div>
+
+    </div>
+    </section>
+
+    <section>
+        <div class="contents center">
+                <h2 style="font-size: 3rem;">이와 같은 데이터가 쌓여
+                    <br>
+                당신의 프로필이 완성됩니다.
+                <img src="alll.gif" style=" margin: auto; width: 500px;">
+            </div>
+        </div>
+    </section>
+
+
+
+    <section style="padding-top: 100px;">
+        <div class="contents center" >
+            <h2 style="font-size: 3rem;">
+            이를 기반으로 알고리즘은
+            <br> 이런 것들을 추천해줍니다.
+            </h2>
+
+        </div>
+    </section>
+
+    <section style="background-image: url(ilikethis.png);
+     background-size: cover; 
+     background-position: center; 
+     background-repeat: no-repeat;
+     height: 1600px;">
+        <div class="ncontents center" style="padding-top: 650px;">
+            <h2 style="color: white; font-size: 3rem;  text-shadow: 0px 4px 20px rgba(0, 0, 0, 0.8);">
+                내가 좋아하는 컨텐츠와 비슷한 컨텐츠</h2>
+        </div>
+    </section>
+
+        <section style="background-image: url(people2.png);
+     background-size: cover; 
+     background-position: center; 
+     background-repeat: no-repeat;
+     height: 700px;
+     margin-top: 300px;">
+        <div class="ncontents center" style="padding-top: 300px;">
+            <h2 style="color: white; font-size: 3rem;  text-shadow: 0px 4px 20px rgba(0, 0, 0, 0.8);">
+                나와 비슷한 사람들이 본 컨텐츠</h2>
+        </div>
+    </section>
+
+
+    <section style= "padding: 300px;">
+        <div class="contents center">
+            <p style="font-size: 2rem;"> 
+            </p>
+            <h2 style="font-size: 3rem;"> 
+                이 두가지가 반복될 수록 
+                <br>알고리즘은 더 사용자의 취향과 비슷해지지만,
+            </h2>
+
+        </div>
+</section>
+
+<section style="background-image: url(break.png);
+        background-size: cover; 
+     background-position: center; 
+     background-repeat: no-repeat;
+     height: 700px;">
+        <div class="ncontents center" style="color: white;">
+            <h2 style="font-size: 3rem; padding-top: 200px;"> 
+                사용자는 더욱더 비슷하고 진부한 
+                <br>컨텐츠만 보게 됩니다.</h2>
+        </div>
+    </section>
+
+
+
+    <section>
+        <div class="contents center">
+            <h2 style="font-size: 2rem; margin-top: 300px; margin-bottom: 300px;"> 
+                그런 알고리즘으로부터 해방시켜드립니다</h2>
+        </div>
+    </section>
+
+    <section>
+        <div class="contents center" style="margin-bottom:200px;">
+            <p style="font-size: 10rem; line-height: 150px;" class="font">CUSTOM ALGORITHM
+            </p>
+        </div>
+    </section>
+
+    <section >
+        <div class="contents left" >
+            <h2 style="font-size: 6rem;">어떻게?</h2>
+            <h2 style="font-size: 2rem;">저희만의 특화된 알고리즘 역공학 기술로,
+                <br> 알고리즘을 역으로 시스템에 먹여 
+                <br>완전히 새로운 알고리즘을 만들어냅니다. 
+            </h2>
+            <video class="video" src="cookiemukbang.mp4" autoplay muted loop 
+            style="display: block; margin: 0 auto; width: 1400px; max-width: 100%;"></video>
+        </div>
+    </section>
+
+
+
+
+    <section style="padding-bottom: 100px; padding-top: 100px;">
+        <div class="contents center">
+            <h2 style="font-size: 4rem; line-height: 130%;">
+                몇번의 클릭으로 당신이 원하는
+                <br> '새로운 나'를 만들어보세요 </h2>
+            <h2 style="font-size: 2rem;">국가, 종교, 성별, 나이, 관심사, 무엇이든 자유롭게 커스텀 해보세요</h2>
+        </div>
+        <div class="contents center">
+            <img src="diff.png" style="width: 1100px; display: block; margin: 0 auto;">
+        </div>
+    </section>
+
+
+
+
+    <section style="padding:300px 0; position: relative;">
+        <div class="contents left">
+            <h2 style="font-size: 5rem; line-height: 110%;"> 
+                내 친구는 
+                <br>뭘 보고 살까?</h2>
+            <h2 style="font-size: 2rem;"> 나의 알고리즘을 공유하고, 
+                <br>친구들의 세계도 구경해보세요. </h2>
+        </div>
+        <div class="absolute" style="position: absolute;" >
+            <img src="p1.png" style=" position: absolute; width:500px; left: 800px; top: 100px;">
+            <img src="p2.png" style=" position: absolute; width:300px; left: 1200px; top: 300px;">
+            <img src="p3.png" style=" position: absolute; width:500px; left: 600px; top:600px;">
+            <img src="globe bitmap2.png" style=" position: absolute; width:200px; left: 100px; top:200px;">
+
+        </div>
+
+    </section>
+
+    <section style="padding-top: 200px;">
+        <div class="contents left">
+            <h2 style="font-size: 2rem;">계정 설정에서 공개 범위를 설정하고,
+                <br> 팔로우한 친구들의 알고리즘도 살펴볼 수 있습니다.</h2>
+                <div>
+            <img src="gongae.png" style= "
+                height:auto; 
+                display: auto;
+                margin: 50px auto;
+                max-width: 100%;">
+        </div>
+    </section>
+
+    <section>
+        <div class="contents flex">
+            <img src="phoneg.png" style="width: 700px;">
+            <h2 style="font-size: 2rem; padding-top: 150px;">
+                알고리즘이 궁금한 
+                <br>친구의 프로필을 눌러보세요.
+                
+                <br>핸드폰의 알고리즘이 웹으로 
+                <br>다시 돌아와 끄기 전까지 
+                <br>친구의 알고리즘으로 변신합니다.</h2>
+        </div>
+    </section>
+
+    <section style="padding-top: 200px; padding-bottom: 300px;">
+        <div class="contents center">
+            <h2 style="font-size: 5rem;">이 사람은 무슨 생각하고 살까?</h2>
+            <h2 style="font-size: 2rem;">친구는 물론, 머릿속이 궁금했던 유명인들의 
+                <br>알고리즘도 살펴볼 수 있습니다!
+            </h2>
+            <p><s>유명인의 계정 공개 설정에 한합니다</s></p>
+        </div>
+
+        <div class="imgflex">
+            <img src="kanye bitmap2.png" style="width: 300px;"> 
+            <img src="elon bitmap.png" style="width: 300px;">
+            <img src="pacw bitmap.png" style="width: 350px;">
+        </div>
+    </section>
+
+
+
+
+    <section style="padding-top: 200px; padding-bottom: 200px; background-image: url(algorithmmm.png); 
+
+    background-attachment: fixed;">
+        <div class=" center" style="color: white;">
+            <h2 style="font-size: 4rem">새로운 알고리즘과 함께 
+                <br>새로운 세상에 빠져보세요</h2>
+        </div>
+    </section>
+
+
+
+<section id="plans" style="background-color: black; color: white; padding: 80px;">
+  <div class="contents center" style="background-color: black; text-align: center;">
+    <h2 class="font" style="font-size: 5rem;">Pricing</h2>
+
+    <div class="pricing-flex" style="padding-top: 100px;">
+
+      <div class="box">                        
+        <p class="font" style="font-size: 4rem;">Free</p>
+        <p style="font-size: 2rem;">커스텀 프로필 1개 생성</p>
+        <p style="font-size: 2rem;">친구 알고리즘 체험 3회</p>
+        <p style="font-size: 4rem; font-weight: bold;">0₩</p>
+        <button class="btn">CA 무료 사용</button>
+      </div>
+
+      <div class="box" style="line-height: 100px;">                        
+        <p class="font" style="font-size: 4rem;">Pro</p>
+        <p style="font-size: 2rem;">커스텀 프로필 5개 생성</p>
+        <p style="font-size: 2rem;">친구 알고리즘 체험 10회</p>
+        <p style="font-size: 4rem; font-weight: bold;">4500₩</p>
+        <button class="btn">프로 플랜 구매하기</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+    
+
+
+    <footer class="footer">
+        <section style="background-color: rgb(213, 213, 213);">
+            <div class="font">
+                <h2>CA Company</h2>
+                <p>Account</p>
+                <p>Manage Your Account</p>
+                <p>CA Account</p>
+            </div>
+        </section>
+    </footer>
+
+
+</body>
+</html>
